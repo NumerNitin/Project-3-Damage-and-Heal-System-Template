@@ -16,3 +16,8 @@ A clean, modular **Damage and Healing System** built for Unreal Engine 5.8, desi
 
 * **Left Click [Key]:** Take Damage (20 HP)
 * **Right Click [Key]:** Heal (20 HP)
+
+### 🛠️ About the Project
+
+Built from the ground up in Unreal Engine 5.8 using C++ and Blueprints as a modular gameplay systems project.
+Have ideas for new features or improvements? Feel free to share your feedback!
